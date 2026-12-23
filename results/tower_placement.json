@@ -1,0 +1,34 @@
+{
+  "k": 3,
+  "threshold_dbm": -70.0,
+  "results": {
+    "exhaustive search (best possible)": {
+      "sites": [
+        1,
+        8,
+        14
+      ],
+      "coverage": 0.4731
+    },
+    "greedy": {
+      "sites": [
+        10,
+        1,
+        8
+      ],
+      "coverage": 0.4563
+    },
+    "QUBO + simulated annealing": {
+      "sites": [
+        1,
+        8,
+        14
+      ],
+      "coverage": 0.4731
+    },
+    "random choice (average)": {
+      "sites": [],
+      "coverage": 0.3679503333333334
+    }
+  }
+}
