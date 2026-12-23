@@ -1,5 +1,12 @@
 # Sionna wireless lab
 
+
+## Dashboard
+
+![Neural demapper](docs/dashboard-neural-demapper.png)
+![Channel estimation](docs/dashboard-channel-estimation.png)
+![Tower placement](docs/dashboard-tower-placement.png)
+
 Three small projects on 5G/6G radio links and network planning, built with [NVIDIA Sionna](https://github.com/NVlabs/sionna) 2.x (PyTorch). They run on a normal laptop CPU, with no GPU and no radio hardware.
 
 | Project | Question | Result |
